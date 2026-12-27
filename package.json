@@ -4,6 +4,10 @@
   "description": "This plugin removes redundant parts of the media description",
   "main": "index.mjs",
   "type": "module",
+  "files": [
+    "index.mjs",
+    "lib"
+  ],
   "scripts": {
     "test": "vitest"
   },
@@ -12,10 +16,25 @@
     "css",
     "media-queries",
     "optimize",
-    "simplify"
+    "simplify",
+    "postcss-plugin"
   ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mistakster/postcss-simplify-media-queries.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mistakster/postcss-simplify-media-queries/issues"
+  },
+  "homepage": "https://github.com/mistakster/postcss-simplify-media-queries#readme",
   "author": "Vladimir Kuznetsov <mistakster@gmail.com>",
   "license": "MIT",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "peerDependencies": {
+    "postcss": "^8.0.0"
+  },
   "dependencies": {
     "css-tree": "^2.3.0"
   },

@@ -1,3 +1,5 @@
-import { default as plugin } from './lib/plugin.mjs';
+import plugin from './lib/plugin.mjs';
 
 export default plugin;
+// lets require() return the plugin itself
+export { plugin as 'module.exports' };
