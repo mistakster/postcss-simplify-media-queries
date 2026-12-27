@@ -20,7 +20,7 @@
     "css-tree": "^2.3.0"
   },
   "devDependencies": {
-    "postcss": "^8.4.33",
-    "vitest": "^1.2.1"
+    "postcss": "^8.5.35",
+    "vitest": "^5.1.2"
   }
 }
